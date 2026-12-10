@@ -3,7 +3,7 @@
   "author": "ExtractorAcestream",
   "image": "https://ciriaco.onrender.com/static/icons/baloncesto.svg",
   "url": "https://ciriaco.onrender.com/",
-  "stations": [
+  "groups": [
     {
       "name": "00:30 // Baloncesto // NCAA // Michigan vs Rutgers",
       "image": "https://static.futbolenlatv.com/img/32/20201215174122-rutgers-basketball.png",
