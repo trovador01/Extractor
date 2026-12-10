@@ -3,31 +3,31 @@
   "author": "ExtractorAcestream",
   "image": "https://ciriaco.onrender.com/static/icons/baloncesto.svg",
   "url": "https://ciriaco.onrender.com/",
-  "groups": [
+  "stations": [
     {
       "name": "00:30 // Baloncesto // NCAA // Michigan vs Rutgers",
       "image": "https://static.futbolenlatv.com/img/32/20201215174122-rutgers-basketball.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "02:00 // Baloncesto // NCAA Femenina // Iowa State vs Iowa",
       "image": "https://static.futbolenlatv.com/img/32/20210120200715-iowa-basketball.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "02:30 // Baloncesto // NCAA // Michigan State vs Maryland",
       "image": "https://static.futbolenlatv.com/img/32/20210120200514-university-of-maryland-basketball.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "04:00 // Baloncesto // NCAA // BYU Cougars vs Utah State",
       "image": "https://static.futbolenlatv.com/img/32/20201203212324-utah-state-football.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "09:30 // Golf // AfrAsia Bank Mauritius Open // Jornada 1",
       "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Golf 2 HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
@@ -69,7 +69,7 @@
     {
       "name": "10:50 // Patinaje artístico // Final del Grand Prix ISU // Programa corto M",
       "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
@@ -99,7 +99,7 @@
     {
       "name": "11:55 // Patinaje artístico // Final del Grand Prix ISU // Programa corto F",
       "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
@@ -129,7 +129,7 @@
     {
       "name": "12:15 // Deportes de Invierno // Copa del mundo de esquí acrobático - Val Thorens // Campo a través - Día 1",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -159,7 +159,7 @@
     {
       "name": "13:00 // Pádel // Master Final // 1/4 Final Femenino - Premier Padel Finals",
       "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Vamos --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
@@ -201,7 +201,7 @@
     {
       "name": "14:00 // Fútbol // FIFA Mundial Sub-17: Semifinales // España vs Senegal",
       "image": "https://static.futbolenlatv.com/img/32/20130727123206-espana.png",
-      "groups": [
+      "stations": [
         {
           "name": "TELEDEPORTE Spain --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130727123206-espana.png",
@@ -225,7 +225,7 @@
     {
       "name": "14:00 // Tenis // Next Gen ATP Finals // Round Robin",
       "image": "https://ciriaco.onrender.com/static/icons/tenis.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Deportes 2 HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/tenis.svg",
@@ -249,7 +249,7 @@
     {
       "name": "14:00 // Deportes de Invierno // Copa del mundo de biatlón F - Le Grand Bornand // Esprín (7,5km)",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -279,7 +279,7 @@
     {
       "name": "14:00 // Snooker // Shoot Out // Día 2 - 1ª ronda",
       "image": "https://ciriaco.onrender.com/static/icons/snooker.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/snooker.svg",
@@ -309,7 +309,7 @@
     {
       "name": "14:30 // Pádel // Master Final // 1/4 Final Masculino - Premier Padel Finals",
       "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Vamos --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
@@ -351,12 +351,12 @@
     {
       "name": "16:00 // Fútbol // FIFA Mundial Sub-17: Semifinales // Francia vs Italia",
       "image": "https://static.futbolenlatv.com/img/32/20130124053558_francia.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "16:00 // Pádel // Master Final // 1/4 Final Femenino - Premier Padel Finals",
       "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Deportes HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
@@ -380,7 +380,7 @@
     {
       "name": "16:30 // Fútbol // Conference: Fase Liga // FC Kairat vs FCU Craiova 1948",
       "image": "https://static.futbolenlatv.com/img/32/20220728194918-fcu-craiova-1948.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 2 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20220728194918-fcu-craiova-1948.png",
@@ -422,7 +422,7 @@
     {
       "name": "17:30 // Pádel // Master Final // 1/4 Final Masculino - Premier Padel Finals",
       "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Deportes HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
@@ -464,7 +464,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // AZ Alkmaar vs Sturm Graz",
       "image": "https://static.futbolenlatv.com/img/32/20130705110853-sturm-graz.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130705110853-sturm-graz.png",
@@ -536,7 +536,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // Anderlecht vs Hoffenheim",
       "image": "https://static.futbolenlatv.com/img/32/20121218101547_1899-hoffenheim.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121218101547_1899-hoffenheim.png",
@@ -602,7 +602,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // O. Marseille vs Celta",
       "image": "https://static.futbolenlatv.com/img/32/20121218091134_celta.png",
-      "groups": [
+      "stations": [
         {
           "name": "Movistar+ --> NEW ERA III",
           "image": "https://static.futbolenlatv.com/img/32/20121218091134_celta.png",
@@ -722,7 +722,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // Rennes vs GNK Dinamo Zagreb",
       "image": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130809095716-dinamo-zagreb.png",
@@ -794,7 +794,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // Hapoel Beer Sheva vs Juventus",
       "image": "https://static.futbolenlatv.com/img/32/20170117094900-juventus.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20170117094900-juventus.png",
@@ -854,7 +854,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // AC Omonia vs Celtic FC",
       "image": "https://static.futbolenlatv.com/img/32/20121221103625_celtic-glasgow.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121221103625_celtic-glasgow.png",
@@ -908,7 +908,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // Jagiellonia Bialystok vs Crystal Palace",
       "image": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20200619100938-crystal-palace.png",
@@ -974,7 +974,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // NK Celje vs Olympiacos",
       "image": "https://static.futbolenlatv.com/img/32/20121221104850_olympiacos.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121221104850_olympiacos.png",
@@ -1022,7 +1022,7 @@
     {
       "name": "18:45 // Fútbol // Europa League: Fase Liga // FC Ararat-Armenia vs NEC Nijmegen",
       "image": "https://static.futbolenlatv.com/img/32/20121219035951_nec-nimega.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121219035951_nec-nimega.png",
@@ -1070,7 +1070,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // Getafe vs Inter Club d'Escaldes",
       "image": "https://static.futbolenlatv.com/img/32/20210618102955-inter-club-descaldes.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 2 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20210618102955-inter-club-descaldes.png",
@@ -1142,7 +1142,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // Freiburg vs Panathinaikos",
       "image": "https://static.futbolenlatv.com/img/32/20140728114034-panathinaikos.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20140728114034-panathinaikos.png",
@@ -1184,7 +1184,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // Trabzonspor vs FKB Jablonec",
       "image": "https://static.futbolenlatv.com/img/32/20130809015755-fkjablonec.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130809015755-fkjablonec.png",
@@ -1226,7 +1226,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // København vs Lugano",
       "image": "https://static.futbolenlatv.com/img/32/20240923181144-fc-lugano.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20240923181144-fc-lugano.png",
@@ -1274,7 +1274,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // Lincoln Red Imps vs FC Midtjylland",
       "image": "https://static.futbolenlatv.com/img/32/20130923112629-fc-midtjylland.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130923112629-fc-midtjylland.png",
@@ -1316,7 +1316,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // KuPS vs CSKA Sofia",
       "image": "https://static.futbolenlatv.com/img/32/20160702092627-cska-sofia.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20160702092627-cska-sofia.png",
@@ -1358,7 +1358,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // SK Brann vs SC Braga",
       "image": "https://static.futbolenlatv.com/img/32/20121220121022_sporting-braga.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121220121022_sporting-braga.png",
@@ -1406,7 +1406,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // Riga FC vs Atalanta",
       "image": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121219034958_atalanta.png",
@@ -1448,7 +1448,7 @@
     {
       "name": "18:45 // Fútbol // Conference: Fase Liga // FC Iberia 1999 vs Crvena Zvezda",
       "image": "https://static.futbolenlatv.com/img/32/20170825030734-zvezda-beograd.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20170825030734-zvezda-beograd.png",
@@ -1490,7 +1490,7 @@
     {
       "name": "18:45 // Baloncesto // Euroliga: Liga Regular // Fenerbahce Istanbul vs Anadolu Efes Istanbul",
       "image": "https://static.futbolenlatv.com/img/32/20191001065117-anadolu-efes-istanbul.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 3 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20191001065117-anadolu-efes-istanbul.png",
@@ -1502,7 +1502,7 @@
     {
       "name": "19:00 // Baloncesto // Euroliga: Liga Regular // Zalgiris Kaunas vs Baskonia",
       "image": "https://static.futbolenlatv.com/img/32/20160907115208-baskonia.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 2 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20160907115208-baskonia.png",
@@ -1514,12 +1514,12 @@
     {
       "name": "19:30 // Boxeo // Título Commonwealth: Peso Pesado // J. Tshikeva vs J. Huni",
       "image": "https://static.futbolenlatv.com/img/32/20130501101148_australia.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "19:45 // Baloncesto // Euroliga: Liga Regular // Hapoel Tel Aviv BC vs ASVEL Lyon-Villeurbanne",
       "image": "https://static.futbolenlatv.com/img/32/20191001070955-asvel-lyon-villeurbanne.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 5 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20191001070955-asvel-lyon-villeurbanne.png",
@@ -1531,7 +1531,7 @@
     {
       "name": "20:00 // Baloncesto // ACB: Liga Regular // Río Breogán vs Bilbao Basket",
       "image": "https://static.futbolenlatv.com/img/32/20161031060317-retabet-bilbao-basket.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN Baloncesto 720p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20161031060317-retabet-bilbao-basket.png",
@@ -1555,7 +1555,7 @@
     {
       "name": "20:30 // Baloncesto // Euroliga: Liga Regular // AX Olimpia Milano vs FC Bayern Basketball",
       "image": "https://static.futbolenlatv.com/img/32/20150901052257-fc-bayern-basketball.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 4 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20150901052257-fc-bayern-basketball.png",
@@ -1567,7 +1567,7 @@
     {
       "name": "20:30 // Baloncesto // Euroliga: Liga Regular // Valencia Basket vs Crvena Zvezda MTS Belgrade",
       "image": "https://static.futbolenlatv.com/img/32/20130716013658-kk-estrella-roja.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Vamos --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130716013658-kk-estrella-roja.png",
@@ -1591,7 +1591,7 @@
     {
       "name": "20:45 // Baloncesto // Euroliga: Liga Regular // Paris Basketball vs Real Madrid Baloncesto",
       "image": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.png",
@@ -1609,7 +1609,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Bayer Leverkusen vs Besiktas",
       "image": "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.png",
@@ -1681,7 +1681,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Real Sociedad vs SCU Torreense",
       "image": "https://static.futbolenlatv.com/img/32/20191001045450-scu-torreense.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20191001045450-scu-torreense.png",
@@ -1777,7 +1777,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // AC Milan vs Sunderland",
       "image": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 2 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121218101008_sunderland.png",
@@ -1855,7 +1855,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Benfica vs OFI Creta",
       "image": "https://static.futbolenlatv.com/img/32/20220908171624-ofi-creta.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20220908171624-ofi-creta.png",
@@ -1915,7 +1915,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // O. Lyonnais vs Saint-Gilloise",
       "image": "https://static.futbolenlatv.com/img/32/20200104093655-saint-gilloise.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20200104093655-saint-gilloise.png",
@@ -1981,7 +1981,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Bournemouth vs Viktoria Plzen",
       "image": "https://static.futbolenlatv.com/img/32/20121221110051_viktoria-plzen.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121221110051_viktoria-plzen.png",
@@ -2029,7 +2029,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Red Bull Salzburg vs Sparta Praha",
       "image": "https://static.futbolenlatv.com/img/32/20211013183539-sparta-praga.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20211013183539-sparta-praga.png",
@@ -2095,7 +2095,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Lech Poznan vs Ferencvaros",
       "image": "https://static.futbolenlatv.com/img/32/20130923113013-ferencvaros.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130923113013-ferencvaros.png",
@@ -2143,7 +2143,7 @@
     {
       "name": "21:00 // Fútbol // Europa League: Fase Liga // Levski Sofia vs Lillestrøm SK",
       "image": "https://static.futbolenlatv.com/img/32/20210122172901-lillestrom-sk.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20210122172901-lillestrom-sk.png",
@@ -2203,7 +2203,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Brighton vs AS Monaco",
       "image": "https://static.futbolenlatv.com/img/32/20240923180846-monaco.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20240923180846-monaco.png",
@@ -2251,7 +2251,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // FC Thun vs Gent",
       "image": "https://static.futbolenlatv.com/img/32/20121222102850_gent.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121222102850_gent.png",
@@ -2293,7 +2293,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Hearts vs Borac Banja Luka",
       "image": "https://static.futbolenlatv.com/img/32/20200907174104-fk-borac-banja-luka.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20200907174104-fk-borac-banja-luka.png",
@@ -2335,7 +2335,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Sint-Truiden VV vs Ajax",
       "image": "https://static.futbolenlatv.com/img/32/20121219035603_ajax.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121219035603_ajax.png",
@@ -2389,7 +2389,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Hajduk Split vs Nordsjælland",
       "image": "https://static.futbolenlatv.com/img/32/20220906171409-fc-nordsjaelland.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20220906171409-fc-nordsjaelland.png",
@@ -2431,7 +2431,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // AGF Aarhus vs Twente",
       "image": "https://static.futbolenlatv.com/img/32/20121219035457_twente.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121219035457_twente.png",
@@ -2485,7 +2485,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Mjällby AIF vs Pafos FC",
       "image": "https://static.futbolenlatv.com/img/32/20210731103700-pafos-fc.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20210731103700-pafos-fc.png",
@@ -2527,7 +2527,7 @@
     {
       "name": "21:00 // Fútbol // Conference: Fase Liga // Klubi Sportiv Egnatia vs Kauno Žalgiris",
       "image": "https://static.futbolenlatv.com/img/32/20211025100120-kauno-zalgiris-fs.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. Liga de Campeones 3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20211025100120-kauno-zalgiris-fs.png",
@@ -2569,7 +2569,7 @@
     {
       "name": "21:00 // Baloncesto // ACB: Liga Regular // UCAM Murcia CB vs Unicaja Málaga",
       "image": "https://static.futbolenlatv.com/img/32/20240318163823-unicaja-malaga.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ VAMOS 2 1080p ** --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20240318163823-unicaja-malaga.png",
@@ -2593,22 +2593,22 @@
     {
       "name": "01:00 // Baloncesto // NCAA // Iowa State vs Iowa",
       "image": "https://static.futbolenlatv.com/img/32/20210120200715-iowa-basketball.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "01:30 // Baloncesto // NBA: Liga Regular // Miami Heat vs Cleveland Cavaliers",
       "image": "https://static.futbolenlatv.com/img/32/20191028090553-cleveland-cavaliers.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "02:00 // Baloncesto // NCAA Femenina // Missouri vs Illinois",
       "image": "https://static.futbolenlatv.com/img/32/20201203212358-illinois-basketball.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "02:00 // Boxeo // Título Internacional: Peso Ligero // C. Diaz vs A. Chaves",
       "image": "https://static.futbolenlatv.com/img/32/20130204101418_argentina.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN3 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130204101418_argentina.png",
@@ -2626,7 +2626,7 @@
     {
       "name": "02:15 // Fútbol Americano // NFL: Liga Regular // New England Patriots vs Minnesota Vikings",
       "image": "https://static.futbolenlatv.com/img/32/20130924045457-minnesota-vikings.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN2 --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20130924045457-minnesota-vikings.png",
@@ -2644,7 +2644,7 @@
     {
       "name": "08:50 // Deportes de Invierno // Copa del mundo de combinada nórdica F - Val di Fiemme // Trampolín largo - Día 1",
       "image": "https://ciriaco.onrender.com/static/img/globe.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/img/globe.png",
@@ -2674,7 +2674,7 @@
     {
       "name": "09:30 // Golf // AfrAsia Bank Mauritius Open // Jornada 2",
       "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Golf 2 HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
@@ -2716,7 +2716,7 @@
     {
       "name": "09:35 // Deportes de Invierno // Copa del mundo de combinada nórdica M - Val di Fiemme // Trampolín largo - Día 1",
       "image": "https://ciriaco.onrender.com/static/img/globe.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/img/globe.png",
@@ -2746,7 +2746,7 @@
     {
       "name": "11:15 // Deportes de Invierno // Copa del mundo de esquí acrobático - Val Thorens // Campo a través - Día 2",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -2776,7 +2776,7 @@
     {
       "name": "11:25 // Patinaje artístico // Final del Grand Prix ISU // Programa corto parejas",
       "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
@@ -2806,7 +2806,7 @@
     {
       "name": "12:40 // Patinaje artístico // Final del Grand Prix ISU // Programa libre M",
       "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
@@ -2836,7 +2836,7 @@
     {
       "name": "14:00 // Deportes de Invierno // Copa del mundo de biatlón M - Le Grand Bornand // Esprín (10km)",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -2866,7 +2866,7 @@
     {
       "name": "14:00 // Snooker // Shoot Out // Día 3 - 2ª ronda",
       "image": "https://ciriaco.onrender.com/static/icons/snooker.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/snooker.svg",
@@ -2896,7 +2896,7 @@
     {
       "name": "15:30 // Deportes de Invierno // Copa del mundo de combinada nórdica M - Val di Fiemme // 7,5km Compact",
       "image": "https://ciriaco.onrender.com/static/img/globe.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/img/globe.png",
@@ -2926,7 +2926,7 @@
     {
       "name": "15:50 // Fútbol // Saudi Pro League // Al Kholood vs Al Hilal",
       "image": "https://static.futbolenlatv.com/img/32/20230208190309-al-hilal.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ VAMOS 2 1080p ** --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20230208190309-al-hilal.png",
@@ -2944,7 +2944,7 @@
     {
       "name": "15:55 // Deportes de Invierno // Copa del mundo de saltos de esquí M - Titisee-Neustadt // Trampolín largo por equipos",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -2974,12 +2974,12 @@
     {
       "name": "16:00 // Baloncesto // Liga U: Primera Fase // Kids&Us Manresa B vs UCAM Murcia CB B",
       "image": "https://static.futbolenlatv.com/img/32/20190925101456-ucam-murcia.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "17:00 // Baloncesto // Liga U: Primera Fase // Barça Basket B vs Real Madrid B Baloncesto",
       "image": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN Baloncesto 3 720p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20160725122745-real-madrid.png",
@@ -3009,7 +3009,7 @@
     {
       "name": "17:00 // Baloncesto // Euroliga: Liga Regular // Dubai Basketball vs Besiktas JK Istanbul",
       "image": "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 3 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20130815104433-besiktas.png",
@@ -3021,7 +3021,7 @@
     {
       "name": "17:30 // Fútbol // FIFA Copa Mundial Femenina // Sorteo Brasil 2027",
       "image": "https://ciriaco.onrender.com/static/img/globe.png",
-      "groups": [
+      "stations": [
         {
           "name": "TELEDEPORTE Spain --> New Loop",
           "image": "https://ciriaco.onrender.com/static/img/globe.png",
@@ -3045,7 +3045,7 @@
     {
       "name": "17:30 // Pádel // Master Final // 1/4 Final Masculino - Premier Padel Finals",
       "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Deportes HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/padel.svg",
@@ -3069,7 +3069,7 @@
     {
       "name": "17:55 // Deportes de Invierno // Copa del mundo de esquí de fondo - Davos // Esprín por equipos",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -3099,12 +3099,12 @@
     {
       "name": "18:30 // Fútbol // Bundesliga F // FC Bayern Femenino vs Nürnberg Femenino",
       "image": "https://static.futbolenlatv.com/img/32/20121219112404_nuremberg.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "18:30 // Fútbol // Bundesliga Segunda // 1. FC Magdeburg vs Nürnberg",
       "image": "https://static.futbolenlatv.com/img/32/20121219112404_nuremberg.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eleven Sports 1 [BE] --> SPORTV",
           "image": "https://static.futbolenlatv.com/img/32/20121219112404_nuremberg.png",
@@ -3122,7 +3122,7 @@
     {
       "name": "18:30 // Fútbol // Saudi Pro League // Al-Ittihad Jeddah Club vs Al Ahli",
       "image": "https://static.futbolenlatv.com/img/32/20130410124626_al-ahli.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ VAMOS 2 1080p ** --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20130410124626_al-ahli.png",
@@ -3140,7 +3140,7 @@
     {
       "name": "18:45 // Deportes de Invierno // Copa del mundo de esquí alpino F - Beaver Creek // Descenso - Día 1",
       "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
-      "groups": [
+      "stations": [
         {
           "name": "Eurosport 1 --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/deportes-invierno.svg",
@@ -3170,7 +3170,7 @@
     {
       "name": "19:00 // Fútbol // 1RFEF: Grupo 2 // Rayo Majadahonda vs Huesca",
       "image": "https://static.futbolenlatv.com/img/32/20121218094125_huesca.png",
-      "groups": [
+      "stations": [
         {
           "name": "1 Federacion (SOLO EVENTOS) --> NEW ERA III",
           "image": "https://static.futbolenlatv.com/img/32/20121218094125_huesca.png",
@@ -3194,7 +3194,7 @@
     {
       "name": "19:00 // Balonmano // Asobal // Recoletas At. Valladolid vs Ademar León",
       "image": "https://static.futbolenlatv.com/img/32/20180910104127-ademar-leon.png",
-      "groups": [
+      "stations": [
         {
           "name": "TELEDEPORTE Spain --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20180910104127-ademar-leon.png",
@@ -3242,7 +3242,7 @@
     {
       "name": "19:00 // Golf // Grant Thornton Invitational // Jornada 1",
       "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
-      "groups": [
+      "stations": [
         {
           "name": "M. Golf 2 HD --> New Loop",
           "image": "https://ciriaco.onrender.com/static/icons/golf.svg",
@@ -3284,12 +3284,12 @@
     {
       "name": "19:30 // Baloncesto // Liga U: Primera Fase // Unicaja Málaga B vs Joventut Badalona B",
       "image": "https://static.futbolenlatv.com/img/32/20190925101350-joventut.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "20:00 // Baloncesto // ACB: Liga Regular // Basquet Girona vs San Pablo Burgos",
       "image": "https://static.futbolenlatv.com/img/32/20190925100606-san-pablo-burgos.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN Baloncesto 720p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20190925100606-san-pablo-burgos.png",
@@ -3313,7 +3313,7 @@
     {
       "name": "20:15 // Baloncesto // Euroliga: Liga Regular // Panathinaikos BC vs Olympiacos Piraeus",
       "image": "https://static.futbolenlatv.com/img/32/20130716014130-olympiacos-bc.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 2 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20130716014130-olympiacos-bc.png",
@@ -3325,7 +3325,7 @@
     {
       "name": "20:30 // Fútbol // Segunda // UD Almería vs Albacete",
       "image": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. LaLiga TV Hypermotion --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121227103702_albacete.png",
@@ -3367,7 +3367,7 @@
     {
       "name": "20:30 // Fútbol // Bundesliga // Hamburger SV vs Schalke 04",
       "image": "https://static.futbolenlatv.com/img/32/20121218102045_schalke-04.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eleven Sports 2 [BE] --> SPORTV",
           "image": "https://static.futbolenlatv.com/img/32/20121218102045_schalke-04.png",
@@ -3385,12 +3385,12 @@
     {
       "name": "20:30 // Baloncesto // Liga U: Primera Fase // Amara Lleida vs Monbus Obradoiro B",
       "image": "https://static.futbolenlatv.com/img/32/20200903182202-obradoiro-clube-baloncesto.png",
-      "groups": []
+      "stations": []
     },
     {
       "name": "20:30 // Baloncesto // Euroliga: Liga Regular // Virtus Bologna vs Maccabi Tel Aviv BC",
       "image": "https://static.futbolenlatv.com/img/32/20130716013716-maccabi-tel-aviv-bc.png",
-      "groups": [
+      "stations": [
         {
           "name": "M+ Baloncesto 4 1080p * --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20130716013716-maccabi-tel-aviv-bc.png",
@@ -3402,7 +3402,7 @@
     {
       "name": "20:45 // Fútbol // Serie A // Udinese vs Frosinone",
       "image": "https://static.futbolenlatv.com/img/32/20131126051712-frosinone.png",
-      "groups": [
+      "stations": [
         {
           "name": "Матч! Футбол HD --> SPORTV",
           "image": "https://static.futbolenlatv.com/img/32/20131126051712-frosinone.png",
@@ -3426,7 +3426,7 @@
     {
       "name": "20:45 // Fútbol // Francia Ligue 1 // Auxerre vs Toulouse",
       "image": "https://static.futbolenlatv.com/img/32/20190209103159-toulouse.png",
-      "groups": [
+      "stations": [
         {
           "name": "Eleven Sports 3 HD [PL] --> SPORTV",
           "image": "https://static.futbolenlatv.com/img/32/20190209103159-toulouse.png",
@@ -3438,7 +3438,7 @@
     {
       "name": "20:45 // Baloncesto // Euroliga: Liga Regular // BC Partizan Beograd vs Barça Basket",
       "image": "https://static.futbolenlatv.com/img/32/20150808023001-barcelona-b.png",
-      "groups": [
+      "stations": [
         {
           "name": "Movistar+ --> NEW ERA III",
           "image": "https://static.futbolenlatv.com/img/32/20150808023001-barcelona-b.png",
@@ -3480,7 +3480,7 @@
     {
       "name": "21:00 // Fútbol // Primera // Elche vs Sevilla FC",
       "image": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.png",
-      "groups": [
+      "stations": [
         {
           "name": "M. LaLiga (disabled) --> New Loop",
           "image": "https://static.futbolenlatv.com/img/32/20121218093043_sevilla.png",
@@ -3558,7 +3558,7 @@
     {
       "name": "21:00 // Baloncesto // ACB: Liga Regular // La Laguna Tenerife vs Kids&Us Manresa",
       "image": "https://static.futbolenlatv.com/img/32/20260921212424-icl-manresa.png",
-      "groups": [
+      "stations": [
         {
           "name": "DAZN Baloncesto 2 1080p ** --> Elcano",
           "image": "https://static.futbolenlatv.com/img/32/20260921212424-icl-manresa.png",
@@ -3570,7 +3570,7 @@
     {
       "name": "21:15 // Fútbol // 1RFEF: Grupo 2 // Sant Andreu vs Alcorcón",
       "image": "https://static.futbolenlatv.com/img/32/20171124045105-alcorcon.png",
-      "groups": [
+      "stations": [
         {
           "name": "1 Federacion (SOLO EVENTOS) --> NEW ERA III",
           "image": "https://static.futbolenlatv.com/img/32/20171124045105-alcorcon.png",
