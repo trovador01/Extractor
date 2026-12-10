@@ -96,14 +96,14 @@
       ]
     },
     {
-      "name": "11:55 // Patinaje artístico // Final del Grand Prix ISU // Programa corto F",
+      "name": "**11:55 // Patinaje artístico // Final del Grand Prix ISU // Programa corto F",
       "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
       "groups": [
         {
           "name": "Eurosport 2 (DETENIDO) --> NEW ERA III",
           "image": "https://ciriaco.onrender.com/static/icons/patinaje-artistico.svg",
           "url": "acestream://32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
-          "info": ""
+          "info": "Este"
         },
         {
           "name": "Eurosport 2 --> SPORTV",
