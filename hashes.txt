@@ -1,27 +1,21 @@
 Identificadores de AceStream
-Generado: 2026-12-18T08:13:44Z
-Total: 48 hashes
+Generado: 2026-12-18T22:00:06Z
+Total: 36 hashes
 ========================================
 
 === BALONCESTO ===
 
-DAZN Baloncesto 720p *
-acestream://2a37702f186f35c83ea11e74d49cd61980c287b1
-
-DAZN Baloncesto 720p **
-acestream://4f1fe617b5f8d4a7fa4d43c71d3d45251274eba8
-
-DAZN Baloncesto 1080p **
-acestream://41e0cc89c21fb3896c0d1ae79daa33fdd2e09beb
-
 DAZN Baloncesto 1080p **
 acestream://040f24b2a366bf34fa97a9f264f76439a69bb7f0
 
-DAZN Baloncesto 2 720p *
-acestream://fd33696e917e476e7fca6211785c67cd8194241e
+DAZN Baloncesto 2 1080p **
+acestream://ede69ffecb14cd65d31257e238c57f1125089236
 
 DAZN Baloncesto 2 1080p **
 acestream://351a742e7d89d600c9d168356d2002fb1d1202cf
+
+DAZN Baloncesto 3 720p *
+acestream://29373dc3f35d0e85e89a2272a1d8b0ed96089e9d
 
 DAZN Baloncesto 3 1080p **
 acestream://7085827d36614e2175b0b20481da844b14b31734
@@ -29,23 +23,11 @@ acestream://7085827d36614e2175b0b20481da844b14b31734
 M+ Baloncesto 1080p *
 acestream://857f6e7439f8a915b2d5bac7e4fa5acd059acb8f
 
-M+ Baloncesto 1080p **
-acestream://54f4887c6f0f397387b3065926d830901a1577c3
-
 M+ Baloncesto 2 1080p **
 acestream://87d88b2a8941d423409d18269526c7edad72b892
 
-M+ Baloncesto 3 1080p *
-acestream://6aea00f932e280cd2a642e6eabe4376dfcfedb71
-
 M+ Baloncesto 3 1080p **
 acestream://8b9eaf7ca1b964ee2cf1cc358a4e13defe622660
-
-M+ Baloncesto 4 1080p **
-acestream://c2555aea01cc0bdf5864d5272150b17f93a871b9
-
-M+ Baloncesto 5 1080p *
-acestream://e15488601826567dbf6586c1b1d29a14e04173be
 
 M+ Baloncesto 5 1080p **
 acestream://5992d586fee56dbc27be91f6fc21cb703e96db0d
@@ -57,9 +39,6 @@ acestream://9e3ed583125d71b589ee494db66bc1398f7c5048
 
 DAZN 1 1080p **
 acestream://bd9bf73925058c4b705b177c32ef51ec1dcf7871
-
-DAZN 2 720p **
-acestream://f5c9d38b46099eba7df738cef2384ad0e84b4913
 
 DAZN 2 1080p **
 acestream://6666989340576bd7bdeacfad0b3a6c375624bbbb
@@ -78,30 +57,10 @@ acestream://b4808e137cd9b343f87e4ce4efce8c1628b3820b
 Eurosport 2 720p **
 acestream://2e6ce2974bc3be1d29511638a828abb5efe3adfc
 
-=== MOVISTAR ===
-
-MOVISTAR PLUS 720p *
-acestream://8c241a6226711bed95ecc52ab0a8a358219cfbee
-
-MOVISTAR PLUS 1080p *
-acestream://527f92fd8a24ec6e3178eeb3f2b0d8b454c6fba9
-
-MOVISTAR PLUS 1080p **
-acestream://a1ec2689c6915b4ea4f78962c9398423275cc6e4
-
 === MOVISTAR DEPORTES ===
-
-M+ Golf 1080p *
-acestream://9b47aa6d30cb6665a37a80ad390b33cac0bea6cb
-
-M+ Golf 1080p **
-acestream://f99219666dfc91fca67b0158b3109ba26d2776d0
 
 M+ Golf 1080p **
 acestream://0328eec792503056be8c8c54a350a4a8f0813e9c
-
-M+ Golf 2 1080p *
-acestream://3ced1e043d49bd6ed33e70f15620e65ee75b1915
 
 M+ Vamos 720p *
 acestream://efe6240756d0daaf1555b354d11f7c7307377069
@@ -111,9 +70,6 @@ acestream://9e26e6ec53fe2b35dcf0daac5effde7fa58aa4a6
 
 M+ Vamos 1080p **
 acestream://97630f86166fc60877097cd7af1dee1b895af7f6
-
-M+ VAMOS 2 1080p **
-acestream://b63c59c1eb580cf0fc2f39c2ad4f905c673c485f
 
 M+ VAMOS 2 1080p **
 acestream://07abea1a96c10672093f09d849c41b8801b50e41
@@ -142,6 +98,12 @@ acestream://d709d8817a70308ca71cc66cd94140ad09da4040
 
 RALLY TV **
 acestream://edfc63904e39eed407b1c480816bf99782d69e76
+
+Real Madrid TV 1080p *
+acestream://e6ccca6f3261af56653fbb3f5130d193ce831ce6
+
+Real Madrid TV 1080p **
+acestream://416e569c6dddfcf995f97ccac5b5d8a143915d0a
 
 Teledeporte 720p *
 acestream://fb0579e07e6d8400912aac2513c3b64b0eb62649
