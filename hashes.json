@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-19T14:41:59Z",
-  "count": 92,
+  "generated": "2026-12-19T20:44:48Z",
+  "count": 87,
   "vps_updated": {
-    "VPS2": "2026-12-19T14:41:56Z",
-    "VPS1": "2026-12-19T14:41:56Z"
+    "VPS1": "2026-12-19T20:44:43Z",
+    "VPS2": "2026-12-19T20:44:43Z"
   },
   "hashes": [
     {
@@ -42,13 +42,6 @@
       "tvg_id": "DAZN Baloncesto 3"
     },
     {
-      "title": "DAZN Baloncesto 3 720p *",
-      "hash": "07660d9f2e89f29b61cdf48310b0c3ae6e6be734",
-      "group": "BALONCESTO",
-      "logo": "https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png",
-      "tvg_id": "DAZN Baloncesto 3"
-    },
-    {
       "title": "DAZN Baloncesto 3 1080p **",
       "hash": "5a73d3adb05bf728ea7c0d7eaefeccd86e1cec47",
       "group": "BALONCESTO",
@@ -65,13 +58,6 @@
     {
       "title": "M+ Baloncesto 1080p *",
       "hash": "3d4a0549e7812c22cedcb1d79a79064a17fb7636",
-      "group": "BALONCESTO",
-      "logo": "https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg",
-      "tvg_id": "M+ Baloncesto"
-    },
-    {
-      "title": "M+ Baloncesto 1080p **",
-      "hash": "e683ac498f7789208e498ddb1dfc7c43f3c850c9",
       "group": "BALONCESTO",
       "logo": "https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg",
       "tvg_id": "M+ Baloncesto"
@@ -131,20 +117,6 @@
       "group": "DAZN",
       "logo": "https://i.ibb.co/FVzKq1y/dazn1.png",
       "tvg_id": "DAZN 1 HD"
-    },
-    {
-      "title": "DAZN 1 1080p **",
-      "hash": "f5371ced835f4b65c6c6d68b77ae68e3b302c3cc",
-      "group": "DAZN",
-      "logo": "https://i.ibb.co/FVzKq1y/dazn1.png",
-      "tvg_id": "DAZN 1 HD"
-    },
-    {
-      "title": "DAZN 2 720p **",
-      "hash": "3752f5baac239825d4a226e18da165ce4b6ee48b",
-      "group": "DAZN",
-      "logo": "https://i.ibb.co/Kz0GXSX/dazn2.png",
-      "tvg_id": "DAZN 2 HD"
     },
     {
       "title": "DAZN 2 1080p *",
@@ -232,7 +204,7 @@
     },
     {
       "title": "DAZN LaLiga 1080p **",
-      "hash": "1ad86bb23e7059259b8fcdb68168661ffdd55bca",
+      "hash": "4b934f173aa054ed2fb4774b273836625998c431",
       "group": "LA LIGA",
       "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png",
       "tvg_id": "DAZN LaLiga HD"
@@ -274,13 +246,6 @@
     },
     {
       "title": "M+ LaLiga 720p *",
-      "hash": "b91951d96a8365cb27a6820f40987a381d409497",
-      "group": "LA LIGA",
-      "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
-      "tvg_id": "M+ LaLiga HD"
-    },
-    {
-      "title": "M+ LaLiga 720p *",
       "hash": "2a5128d0fda82161ceb5c5ac76a7ff8f6eaf3a46",
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
@@ -294,8 +259,15 @@
       "tvg_id": "M+ LaLiga HD"
     },
     {
-      "title": "M+ LaLiga 1080p *",
-      "hash": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
+      "title": "M+ LaLiga 720p *",
+      "hash": "b91951d96a8365cb27a6820f40987a381d409497",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
+      "tvg_id": "M+ LaLiga HD"
+    },
+    {
+      "title": "M+ LaLiga 720p **",
+      "hash": "9611fd404c286e79b8653961157989fbacb4b131",
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
       "tvg_id": "M+ LaLiga HD"
@@ -303,6 +275,13 @@
     {
       "title": "M+ LaLiga 1080p *",
       "hash": "4d5be4a9ac0640abdaae6055e95733c7b21b799b",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
+      "tvg_id": "M+ LaLiga HD"
+    },
+    {
+      "title": "M+ LaLiga 1080p *",
+      "hash": "e21fad511c4de5bbb07f0e16fda7d3841f5d9c63",
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
       "tvg_id": "M+ LaLiga HD"
@@ -316,7 +295,21 @@
     },
     {
       "title": "M+ LaLiga 2 720p **",
-      "hash": "9e243c5ee233aa3862796ed4db2dd881d89601c6",
+      "hash": "b05ec4eb99bdbdeaaceace20a671f0f7af7e9900",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/Tc97zSb/liga2.png",
+      "tvg_id": "M+ LaLiga 2 HD"
+    },
+    {
+      "title": "M+ LaLiga 2 1080p *",
+      "hash": "7da44cc7d644f136be3fcc616110d42d82e60513",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/Tc97zSb/liga2.png",
+      "tvg_id": "M+ LaLiga 2 HD"
+    },
+    {
+      "title": "M+ LaLiga 2 1080p **",
+      "hash": "9ee719a317ed94d4b9cbc7fd70cf05fa479ae332",
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/Tc97zSb/liga2.png",
       "tvg_id": "M+ LaLiga 2 HD"
@@ -324,6 +317,20 @@
     {
       "title": "M+ LaLiga 3 720p *",
       "hash": "4446cf1f02bb2f26cb6cacde0fa9c02eee7d0fcd",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/BZF0xG9/liga3.png",
+      "tvg_id": "M+ LaLiga 3 HD"
+    },
+    {
+      "title": "M+ LaLiga 3 1080p **",
+      "hash": "0e6efc661793f047df9cecf860bbb55b88923e9c",
+      "group": "LA LIGA",
+      "logo": "https://i.ibb.co/BZF0xG9/liga3.png",
+      "tvg_id": "M+ LaLiga 3 HD"
+    },
+    {
+      "title": "M+ LaLiga 3 **",
+      "hash": "fc0e4fbd8465d364f13461ab551c0fbb87052852",
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/BZF0xG9/liga3.png",
       "tvg_id": "M+ LaLiga 3 HD"
@@ -343,6 +350,13 @@
       "tvg_id": "M+ LaLiga 4"
     },
     {
+      "title": "M+ LaLiga 4 1080p **",
+      "hash": "ee793ce7075101090490b205de88f3f659ab0a54",
+      "group": "LA LIGA",
+      "logo": "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/laliga-tv-4-por-movistar-plus-es.png",
+      "tvg_id": "M+ LaLiga 4"
+    },
+    {
       "title": "M+ LALIGA 5 1080p **",
       "hash": "5bfaac61cd5d2338b5a0b68d1652702165fc3266",
       "group": "LA LIGA",
@@ -355,13 +369,6 @@
       "group": "LA LIGA",
       "logo": "https://i.ibb.co/yfV1Q8n/liga.png",
       "tvg_id": ""
-    },
-    {
-      "title": "M+ Liga de Campeones 1080p *",
-      "hash": "03d050d08fca172e9e66114e31e71c23fe0d37ee",
-      "group": "LIGA DE CAMPEONES",
-      "logo": "https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png",
-      "tvg_id": "M+ Liga de Campeones HD"
     },
     {
       "title": "M+ Liga de Campeones 2 1080p *",
@@ -383,13 +390,6 @@
       "group": "MOVISTAR",
       "logo": "https://i.ibb.co/hFYPWbpJ/plus.png",
       "tvg_id": "Movistar Plus+ HD"
-    },
-    {
-      "title": "M+ Deportes 1080p **",
-      "hash": "1ea99918b72ea4de0c4d55a2555f475b3ae41bd9",
-      "group": "MOVISTAR DEPORTES",
-      "logo": "https://i.ibb.co/CV4CLjz/deportes.png",
-      "tvg_id": "M+ Deportes HD"
     },
     {
       "title": "M+ Deportes 2 720p *",
@@ -469,13 +469,6 @@
       "tvg_id": "M+ Deportes 7"
     },
     {
-      "title": "M+ Deportes 7 1080p **",
-      "hash": "93b46b09e43b41a651f0c303214b7cf79263f28f",
-      "group": "MOVISTAR DEPORTES",
-      "logo": "https://www.movistarplus.es/recorte/n/caratula5/M2114916V1621463",
-      "tvg_id": "M+ Deportes 7"
-    },
-    {
       "title": "M+ Golf 720p *",
       "hash": "c22bf52b7f9bd552e3b8b440ca0856080687fd90",
       "group": "MOVISTAR DEPORTES",
@@ -483,22 +476,8 @@
       "tvg_id": "M+ Golf HD"
     },
     {
-      "title": "M+ Golf 1080p *",
-      "hash": "9b47aa6d30cb6665a37a80ad390b33cac0bea6cb",
-      "group": "MOVISTAR DEPORTES",
-      "logo": "https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png",
-      "tvg_id": "M+ Golf HD"
-    },
-    {
       "title": "M+ Golf 1080p **",
       "hash": "38ec6e05e29f817cf84d224e3341cb8e6c459e74",
-      "group": "MOVISTAR DEPORTES",
-      "logo": "https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png",
-      "tvg_id": "M+ Golf HD"
-    },
-    {
-      "title": "M+ Golf 1080p **",
-      "hash": "7f57db43ed490c5ff8a75d7a45d64fd55a1a9ba8",
       "group": "MOVISTAR DEPORTES",
       "logo": "https://www.vhv.rs/dpng/d/424-4244985_file-movistar-golf-svg-logo-movistar-golf-hd.png",
       "tvg_id": "M+ Golf HD"
@@ -527,13 +506,6 @@
     {
       "title": "M+ VAMOS 3 720p *",
       "hash": "3b9aa94815ac84a43dc3d613ed7b897e6fa25028",
-      "group": "MOVISTAR DEPORTES",
-      "logo": "https://i.ibb.co/gWMRpFB/vamos.png",
-      "tvg_id": "M+ Vamos 3"
-    },
-    {
-      "title": "M+ VAMOS 3 720p **",
-      "hash": "f132d92e0c689024686135556218e12054d50cda",
       "group": "MOVISTAR DEPORTES",
       "logo": "https://i.ibb.co/gWMRpFB/vamos.png",
       "tvg_id": "M+ Vamos 3"
@@ -621,13 +593,6 @@
       "group": "DEPORTES",
       "logo": "https://img2.rtve.es/n/15966755",
       "tvg_id": "Teledeporte"
-    },
-    {
-      "title": "Sky Sport Golf **",
-      "hash": "95a2caf576cdb487c4178631445b9fe50b916358",
-      "group": "GOLF",
-      "logo": "",
-      "tvg_id": ""
     },
     {
       "title": "Sky Sports Golf 720p *",
