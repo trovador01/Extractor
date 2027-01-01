@@ -1,0 +1,89 @@
+Identificadores de AceStream
+Generado: 2027-01-01T23:00:05Z
+Total: 23 hashes
+========================================
+
+=== BALONCESTO ===
+
+DAZN Baloncesto 2 1080p **
+acestream://e99bab327262c621d57ada03898d17a3df820f3b
+
+M+ Baloncesto 720p **
+acestream://1377d30f3fd9b4f6fbfb69b9bae4035174c1effe
+
+M+ Baloncesto 2 1080p **
+acestream://b1d2600898cef21005f52c7bd918f2f9ec4b1e14
+
+M+ Baloncesto 3 1080p **
+acestream://1f27d3db59045af121e4d8ffdf38b2ff71f75bdb
+
+=== DAZN ===
+
+DAZN 2 720p **
+acestream://8800c9caefe80f98927c29697b0510b7c52778a2
+
+DAZN 3 1080p **
+acestream://97239e41ac9557a57522f5f6425d7628858629af
+
+=== EUROSPORT ===
+
+Eurosport 2 720p **
+acestream://d3a6ee2afb5d2f210be9669a5c6f690dd2b9a8b6
+
+Eurosport 2 1080p *
+acestream://747e86f40c533b414f2299132aa2e04794eb233d
+
+Eurosport 2 1080p **
+acestream://c86a645257052206ef3a6b70e8c1519e0b6642a4
+
+=== HYPERMOTION ===
+
+LaLiga TV Hypermotion 2 1080p **
+acestream://0e716c1089c911cf0fc531dd111c88a017d94a6a
+
+=== LA LIGA ===
+
+DAZN LaLiga 720p **
+acestream://9586d1349312c0e7dd9090d6218f84f9f65392ad
+
+SKY Sports LaLiga 720p **
+acestream://7da833de6dab3751eb0772638685628a0c92e54d
+
+=== LIGA DE CAMPEONES ===
+
+M+ Liga de Campeones 720p *
+acestream://98d6e1ceca94e76521035953d6d7486e8d3b33c7
+
+M+ Liga de Campeones 720p **
+acestream://84aa25c3e6189b6e1ebdfb86b24715f8fedb2ed1
+
+M+ Liga de Campeones 1080p *
+acestream://5ff2b3e747cab7934d96df3f60e91703596130b0
+
+M+ Liga de Campeones 1080p **
+acestream://10004a01b4ea9b0b8e83638108599c2c37ec649d
+
+M+ Liga de Campeones 3 1080p **
+acestream://b37bc36a5a0e57b82b6be37bddd2128e88511078
+
+M+ Liga de Campeones 4 720p **
+acestream://ddc18c5c32879f570233c8690faf8de6cf6409c2
+
+=== MOVISTAR DEPORTES ===
+
+M+ Deportes 720p **
+acestream://ca4c740884a8ef8d1ddd4bc798cabdc4e0f7bb93
+
+M+ Deportes 2 1080p **
+acestream://b5f896829456913312c29e602cfbe1b97e2628b5
+
+M+ Vamos 720p *
+acestream://1c5268027b75c59b8df4bebd4cc66ea2355086ed
+
+M+ Vamos 1080p *
+acestream://e88d527a51ec7de63cc9383f16ff4fd94dde2de5
+
+=== RFEF TV ===
+
+RFEF TV 1080p **
+acestream://57eb4b35991ecd21af01ceadfad3fc5e8888944a
